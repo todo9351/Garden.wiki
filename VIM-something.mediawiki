@@ -3,3 +3,4 @@
 * 插件的位置：/usr/shared/vim/vimxxx/plugin/
 =常见问题=
 #[[how-to-jump-in-code|如何跳转到之前的位置，或者来回跳来跳去？]]
+#[[how-to-share-sys-paste-panel|拷贝了代码，怎么粘贴到vim中呀，右键一下就变成Virsual模式了]]
