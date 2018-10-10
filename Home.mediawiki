@@ -7,4 +7,4 @@ Try to write something in English.
 *[[vim-something|VIM something]]
 *[[note-shell|Shell]]
 
-*[[Version|版权声明]]
+*[[Copyright|Copyright]]
