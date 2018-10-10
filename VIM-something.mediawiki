@@ -1,4 +1,5 @@
 =环境搭建=
-* vim + ctags + taglist + cscope + OmniComplete + winmanager + autocomplete
-=常见问题
+* vim + ctags + taglist + cscope + OmniComplete + winmanager + autocomplete + autosave
+* 插件的位置：/usr/shared/vim/vimxxx/plugin/
+=常见问题=
 #[[how-to-jump-in-code|如何跳转到之前的位置，或者来回跳来跳去？]]
