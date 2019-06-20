@@ -1,4 +1,5 @@
 [[shell传参]]
+[[HowToHwaddr|在 linux shell 环境下，获取 MAC 值 并修改第三个值为AB, 如 00:01:02:03:04:05，改成 00:01:AB:03:04:05]]
 = shell parameter pass =
     fun()
     {
