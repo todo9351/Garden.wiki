@@ -9,3 +9,5 @@
     var=`fun`
 
     run them in shell env, you will find answer.
+
+= shell常用技巧Howto
