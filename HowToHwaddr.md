@@ -1,5 +1,6 @@
  Q: 在 linux shell 环境下，获取 MAC 值 并修改第三个值为AB, 如 00:01:02:03:04:05，改成 00:01:AB:03:04:05。
  A：
+·
  ifconfig 获取信息如下
  admin@XXXXX:/# ifconfig eth0
  eth0      Link encap:Ethernet  HWaddr 00:D0:F8:11:33:66  
@@ -14,7 +15,7 @@
  grep： 可以获得关键字的行；
  awk：  分隔用。
  sed：  用正则表达式来匹配数据，做一些替换等操作。
- 
+ ·
  1 grep 获得行数据：
  admin@xxxxxx:/# ifconfig eth0 | grep HWaddr
  eth0      Link encap:Ethernet  HWaddr 00:D0:F8:11:33:66  
