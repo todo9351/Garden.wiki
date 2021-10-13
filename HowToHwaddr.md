@@ -1,8 +1,10 @@
- # Q: 在 linux shell 环境下，获取 MAC 值 并修改第三个值为AB, 如 00:01:02:03:04:05，改成 00:01:AB:03:04:05。
+ Q: 在 linux shell 环境下，获取 MAC 值 并修改第三个值为AB, 如 00:01:02:03:04:05，改成 00:01:AB:03:04:05。
+
+***
+
  A：
-`
- ifconfig 获取信息如下
- admin@XXXXX:/# ifconfig eth0
+ifconfig 获取信息如下
+ `admin@XXXXX:/# ifconfig eth0`
  eth0      Link encap:Ethernet  HWaddr 00:D0:F8:11:33:66  
            UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
            RX packets:585490 errors:0 dropped:0 overruns:0 frame:0
