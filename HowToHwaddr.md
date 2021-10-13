@@ -3,8 +3,8 @@
 ***
 
  A：
-ifconfig 获取信息如下
- `admin@XXXXX:/# ifconfig eth0`
+ifconfig 获取信息如下<br/>
+` admin@XXXXX:/# ifconfig eth0
  eth0      Link encap:Ethernet  HWaddr 00:D0:F8:11:33:66  
            UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
            RX packets:585490 errors:0 dropped:0 overruns:0 frame:0
@@ -12,7 +12,7 @@ ifconfig 获取信息如下
            collisions:0 txqueuelen:1000 
            RX bytes:39751614 (37.9 MiB)  TX bytes:29467701 (28.1 MiB)
            Interrupt:3 
- 
+ `
  我们就是要获取 HWaddr 后的MAC值，接下来就是解析的工作了。 几个小工具：
  grep： 可以获得关键字的行；
  awk：  分隔用。
